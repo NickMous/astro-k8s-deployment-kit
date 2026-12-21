@@ -113,7 +113,7 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Prepare Docker image name
         id: docker
@@ -180,7 +180,7 @@ jobs:
       # `sentry-cli releases set-commits --auto` reads git history and the
       # remote from the working directory, so it needs the full clone.
       - name: Checkout code
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
