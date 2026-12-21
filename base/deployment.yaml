@@ -17,6 +17,7 @@ spec:
         app.kubernetes.io/name: app
         app.kubernetes.io/component: web
     spec:
+      automountServiceAccountToken: false
       # Pull secret for the private GHCR package. `ghcr-login-secret` is the
       # name fleet-infra's general-secrets creates in every app namespace;
       # patch it in your overlay if yours differs. Harmless when the package

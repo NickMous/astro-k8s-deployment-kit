@@ -4,6 +4,7 @@ kind: Kustomization
 resources:
   - deployment.yaml
   - service.yaml
+  - network-policy.yaml
 
 # The nginx server config ships as a ConfigMap so projects inherit config
 # fixes via a ?ref= bump instead of rebuilding their image. The generated

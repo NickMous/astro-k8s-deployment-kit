@@ -14,6 +14,7 @@ same shape, same naming, same workflow contract.
 base/                       # kustomize: always included
   deployment.yaml           # single web container, non-root, read-only rootfs
   service.yaml              # app Service (port 80 -> http)
+  network-policy.yaml       # ingress only from the same namespace and Traefik
   nginx-default.conf        # nginx server block (brotli/gzip static, SPA-free routing)
   kustomization.yaml
 
