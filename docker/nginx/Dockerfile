@@ -16,7 +16,7 @@
 # Dynamic modules must be compiled against the exact nginx version they load
 # into, so the builder stage starts from the same image and reads its version.
 
-ARG NGINX_IMAGE_TAG=1.30-alpine
+ARG NGINX_IMAGE_TAG=1.31-alpine
 
 FROM nginxinc/nginx-unprivileged:${NGINX_IMAGE_TAG} AS builder
 
